@@ -151,7 +151,8 @@
       h1 { font-size: 3.1rem; }
     }
   </style>
-</head>
+<link rel="stylesheet" href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css">
+  </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
@@ -731,15 +732,188 @@
           <h3>What changes across two centuries</h3>
           <p>Some changes are visible without any statistics. Washington's first address averages about 62 words a sentence. The most recent addresses average about 16. Sentences have shortened steadily, and the modern address is built to be heard in short, quotable lines rather than read as long periods. The vocabulary turns over with history: <em>union</em> dominates the middle of the nineteenth century and then recedes, <em>freedom</em> rises through the Cold War, and words like <em>terror</em> and <em>jobs</em> belong entirely to the newest era. A few words never leave. <em>People</em> appears in 58 of the 60 addresses, <em>great</em> in 57, and <em>nation</em> and <em>citizens</em> in 55 each. The presidency changes its subject every generation. It never changes its audience.</p>
           <h3>What changed, era by era</h3>
-          <p>The era cards above set the seven vocabularies side by side. Read in order, they show the presidency changing the subject, one era at a time.</p>
-          <p><strong>Founding &amp; Early Republic, 1789 to 1825 (average 2,093 words).</strong> The characteristic words are the vocabulary of building a state: government, constitution, union, citizens. The speeches explain a new machine while it is still being assembled.</p>
-          <p><strong>Jacksonian &amp; Antebellum, 1829 to 1857 (average 3,336 words).</strong> These are the longest speeches of any era, and the words turn argumentative: power, powers, executive, interests. The presidency is defending its own reach.</p>
-          <p><strong>Civil War &amp; Reconstruction, 1861 to 1873 (average 1,701 words).</strong> The shortest era. Union moves to the front of the vocabulary, and law, right, and constitutional gather around it. The address narrows to a single emergency.</p>
-          <p><strong>Gilded Age &amp; Progressive Era, 1877 to 1917 (average 2,675 words).</strong> Congress, business, and policy enter the characteristic words. The inaugural becomes a legislative program, a list of what the government plans to do.</p>
-          <p><strong>Interwar, Depression &amp; World War II, 1921 to 1945 (average 2,414 words).</strong> World and democracy rise, and economic enters the list. The speech is no longer addressed only to Americans.</p>
-          <p><strong>Cold War, 1949 to 1985 (average 1,945 words).</strong> Freedom and peace lead the words of the era, with world still at the top. The president is speaking over the crowd, to other nations listening in.</p>
-          <p><strong>Post-Cold War &amp; Contemporary, 1989 to 2025 (average 2,113 words).</strong> America and americans take the top spots, today and thank arrive, and words like terror and jobs define individual speeches only in this era. The vocabulary turns back toward the country itself, and toward the moment at hand.</p>
-          <p>Read as one story, the defining words of each era are the words of the problem the incoming president had been handed. The vocabulary is a record of what the country was worried about, written by the person elected to answer it.</p>
+          <p>The timeline below walks the seven eras in order: what the country was living through, what its presidents talked about and promised, and how the language shifted from one era to the next.</p>
+          <style>
+            #fp-timeline { width: 100%; height: 640px; background: #ffffff; border-radius: 14px; overflow: hidden; margin: 16px 0 8px; }
+            @media (max-width: 640px) { #fp-timeline { height: 560px; } }
+          </style>
+          <div id="fp-timeline"></div>
+          <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>
+          <script>
+            var FP_TIMELINE_DATA = {
+  "title": {
+    "text": {
+      "headline": "What changed, era by era",
+      "text": "<p>Sixty speeches, seven eras, one office. Each stop on this timeline is an era of the inaugural address: what the country was living through, what its presidents talked about, what they promised, and how the language moved on from the era before.</p>"
+    }
+  },
+  "scale": "human",
+  "events": [
+    {
+      "start_date": {
+        "year": 1789,
+        "month": 4,
+        "day": 30
+      },
+      "end_date": {
+        "year": 1825,
+        "month": 3,
+        "day": 4
+      },
+      "display_date": "1789 to 1825",
+      "text": {
+        "headline": "Founding and Early Republic: a new government explains itself",
+        "text": "<p>The first ten addresses are the sound of a government inventing itself. Washington sets the tone: humble, reluctant, and careful to say the republic rests on the virtue of its people rather than on him. Jefferson uses his first address to heal a bitter election, promising equal justice and peace with all nations. Madison speaks under the shadow of approaching war with Britain, and Monroe, in longer and more technical speeches, lays out revenue, defense, and commerce like a report to the nation. Nobody yet performs for a crowd. These are formal essays read aloud, long sentences building the case that this experiment in self government can hold together.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Inauguration_of_George_Washington_by_Ramon_Elorriaga.jpg/1280px-Inauguration_of_George_Washington_by_Ramon_Elorriaga.jpg",
+        "caption": "George Washington takes the oath of office at Federal Hall, New York, April 30, 1789.",
+        "credit": "Painting by Ramon de Elorriaga, 1889. Public domain, via Wikimedia Commons."
+      },
+      "unique_id": "era-founding"
+    },
+    {
+      "start_date": {
+        "year": 1829,
+        "month": 3,
+        "day": 4
+      },
+      "end_date": {
+        "year": 1857,
+        "month": 3,
+        "day": 4
+      },
+      "display_date": "1829 to 1857",
+      "text": {
+        "headline": "Jacksonian and Antebellum: the people's president, and a union under strain",
+        "text": "<p>Jackson changes the voice. The president now claims to speak for ordinary people against entrenched interests, and his short first address promises economy, reform, and strict limits on federal power. The speeches then grow long and legalistic as the argument shifts to the Union itself. Van Buren defends the system he inherited in the middle of a financial panic, Harrison delivers the longest address ever, a two hour lecture on constitutional restraint, and Polk speaks of expansion, welcoming Texas into the Union. By the 1850s the strain shows: Pierce and Buchanan circle the slavery question, insisting the Constitution and compromise can still hold a fracturing country together.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/James_Buchanan_inauguration_1857.jpg/1280px-James_Buchanan_inauguration_1857.jpg",
+        "caption": "James Buchanan's inauguration at the Capitol, March 4, 1857, the first inauguration ever photographed.",
+        "credit": "Photograph attributed to John Wood, 1857. Public domain, Library of Congress, via Wikimedia Commons."
+      },
+      "unique_id": "era-jacksonian"
+    },
+    {
+      "start_date": {
+        "year": 1861,
+        "month": 3,
+        "day": 4
+      },
+      "end_date": {
+        "year": 1873,
+        "month": 3,
+        "day": 4
+      },
+      "display_date": "1861 to 1873",
+      "text": {
+        "headline": "Civil War and Reconstruction: saving the Union, then settling its accounts",
+        "text": "<p>Only four addresses, and the era is dominated by one emergency. Lincoln's first address is a lawyer's brief for the Union, arguing that no state can lawfully leave it, addressed as much to the South as to the crowd in front of him. His second, barely 700 words, drops the legal argument entirely and reads the war as a judgment on the whole nation for slavery, ending with a call for malice toward none. Grant brings the tone back to earth: debts to pay honestly, laws to enforce, peace to keep. The language turns from saving the Union to settling its accounts, in the shortest and plainest speeches of the century so far.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Abraham_Lincoln_Andrew_Johnson_1865_Inauguration.jpg/1280px-Abraham_Lincoln_Andrew_Johnson_1865_Inauguration.jpg",
+        "caption": "Abraham Lincoln's second inauguration at the Capitol, March 4, 1865.",
+        "credit": "Photograph by Alexander Gardner, 1865. Public domain, Library of Congress, via Wikimedia Commons."
+      },
+      "unique_id": "era-civilwar"
+    },
+    {
+      "start_date": {
+        "year": 1877,
+        "month": 3,
+        "day": 5
+      },
+      "end_date": {
+        "year": 1917,
+        "month": 3,
+        "day": 5
+      },
+      "display_date": "1877 to 1917",
+      "text": {
+        "headline": "Gilded Age and Progressive Era: the address becomes a program of government",
+        "text": "<p>The address becomes a working document of government. Hayes opens the era promising to serve the whole country after a disputed election, protect rights in the South, and reform the civil service. Garfield and Benjamin Harrison take up the ballot, suffrage, and the tariff. McKinley talks revenue and business, and then, in 1901, an America with new duties overseas after the war with Spain. Taft delivers the longest policy catalogue of the era, tariffs, railroads, conservation, the Philippines, while Wilson closes it in a different register, shorter and moral, arguing that government must serve the whole people rather than privilege. Across forty years, ceremony has become a legislative program with a philosophy attached.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Theodore_Roosevelt_1905_Inauguration.jpg/1280px-Theodore_Roosevelt_1905_Inauguration.jpg",
+        "caption": "Theodore Roosevelt delivers his inaugural address at the Capitol, March 4, 1905.",
+        "credit": "Photograph, 1905. Public domain, Library of Congress, via Wikimedia Commons."
+      },
+      "unique_id": "era-gilded"
+    },
+    {
+      "start_date": {
+        "year": 1921,
+        "month": 3,
+        "day": 4
+      },
+      "end_date": {
+        "year": 1945,
+        "month": 1,
+        "day": 20
+      },
+      "display_date": "1921 to 1945",
+      "text": {
+        "headline": "Interwar, Depression and World War II: crisis at home, then war abroad",
+        "text": "<p>Harding asks for a return to normal life after the First World War, Coolidge for lower taxes and thrift, and Hoover, months before the crash, for steady progress and stronger law enforcement. Then the ground gives way. Roosevelt's first address in 1933 is the turning point: a promise of action against fear itself, treating the Depression like a war to be fought. His second speaks of millions still living in want, his third of democracy itself on trial as Europe falls, and his fourth, in 1945, is a brief wartime report on lessons learned and a peace still to be won. The audience widens with radio: these presidents speak to a whole nation listening at home, and increasingly to the world beyond it.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Flickr_-_USCapitol_-_Franklin_D._Roosevelt%27s_First_Inauguration.jpg/1280px-Flickr_-_USCapitol_-_Franklin_D._Roosevelt%27s_First_Inauguration.jpg",
+        "caption": "Franklin D. Roosevelt's first inauguration at the Capitol, March 4, 1933.",
+        "credit": "Photograph, Architect of the Capitol. Public domain, via Wikimedia Commons."
+      },
+      "unique_id": "era-interwar"
+    },
+    {
+      "start_date": {
+        "year": 1949,
+        "month": 1,
+        "day": 20
+      },
+      "end_date": {
+        "year": 1985,
+        "month": 1,
+        "day": 21
+      },
+      "display_date": "1949 to 1985",
+      "text": {
+        "headline": "Cold War: speaking to the whole world",
+        "text": "<p>From Truman onward, the inaugural address speaks to two audiences at once: Americans, and everyone listening abroad. Truman draws the line between freedom and communism and promises support to free peoples everywhere. Eisenhower speaks of peace through strength and faith. Kennedy asks a new generation to bear any burden in the cause of liberty, and Johnson turns the same energy homeward with his covenant of a Great Society. Nixon promises to lower voices and end an era of confrontation, Carter speaks of human rights and admitted limits, and Reagan reframes the contest itself: government is the problem at home, and freedom, backed by strength, will outlast its rivals abroad.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/John_F._Kennedy_is_sworn_in_as_35th_President_of_the_United_States._United_States_Capitol%2C_Washington%2C_D.C._-_NARA_-_194170.jpg/960px-John_F._Kennedy_is_sworn_in_as_35th_President_of_the_United_States._United_States_Capitol%2C_Washington%2C_D.C._-_NARA_-_194170.jpg",
+        "caption": "John F. Kennedy is sworn in at the Capitol, January 20, 1961.",
+        "credit": "Photograph by Abbie Rowe, National Archives and Records Administration (NAID 194170). Public domain."
+      },
+      "unique_id": "era-coldwar"
+    },
+    {
+      "start_date": {
+        "year": 1989,
+        "month": 1,
+        "day": 20
+      },
+      "end_date": {
+        "year": 2025,
+        "month": 1,
+        "day": 20
+      },
+      "display_date": "1989 to 2025",
+      "text": {
+        "headline": "Post-Cold War and Contemporary: the subject turns home",
+        "text": "<p>With the Cold War won, the speeches turn homeward and grow more personal. George H. W. Bush offers a kinder, gentler nation. Clinton promises renewal and change. George W. Bush speaks of civility and American ideals, before his second address makes the spread of freedom the mission after the September 11 attacks. Obama answers a financial crisis with a call to rebuild through work and responsibility, then argues that equality's promise is still unfinished. Trump in 2017 promises that forgotten Americans will be forgotten no longer, Biden in 2021 answers a pandemic and a divided capital with a plea for unity, and Trump in 2025 promises a golden age beginning immediately. The sentences are the shortest in the corpus, built for quotation.</p>"
+      },
+      "media": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Barack_Obama_Inauguration_Oath.jpg/1280px-Barack_Obama_Inauguration_Oath.jpg",
+        "caption": "Barack Obama takes the oath of office at the Capitol, January 20, 2009.",
+        "credit": "Photograph by Master Sgt. Cecilio Ricardo, US Air Force. Public domain, via Wikimedia Commons."
+      },
+      "unique_id": "era-postcoldwar"
+    }
+  ]
+};
+            var fpTimeline = new TL.Timeline('fp-timeline', FP_TIMELINE_DATA, { hash_bookmark: false, timenav_height: 170 });
+          </script>
           <h3>Conclusion</h3>
           <p>The main finding is simple to say and took a computer to see clearly. The inaugural address has not changed what it is for in two centuries. It still speaks to the same audience, the people, a word that shows up in 58 of the 60 addresses. What changed is how it speaks. Sentences fell from about 62 words in Washington's first address to about 16 in the most recent ones, and the words that define each speech turn over with history: union in the nineteenth century, freedom in the Cold War, terror and jobs only in the newest era. A word can be everywhere and still say little about one speech in particular. People is the clearest case. It appears 595 times across the corpus, but it almost never defines a single address, because every president says it. Freedom is the opposite case. It appears in 37 addresses, but it defines only a few: Truman in 1949, both Eisenhower addresses, both Reagan addresses, and George W. Bush in 2005. Those are the speeches where freedom is not just present, it is the point. That difference, between a word appearing, a word defining one speech, and a word holding one speech together from the inside, is what the two methods in this exhibit are for. TF-IDF finds the defining words. TextRank finds the central ones. Reading one speech at a time, I would have noticed the short sentences and the repeated words. Reading all 60 together by computer, I could see which words belong to an era and which ones belong to everyone, and that is the part reading alone would have missed.</p>
           <p>That turnover is the clearest lesson in the data. The vocabulary of the inaugural address changes with the political and economic climate the president is entering: union when the country is coming apart, economic language when the economy is in crisis, freedom when the country faces an ideological rival, terror and jobs when it feels attacked and insecure at home. It is also what makes a corpus like this useful for academic research beyond one exhibit. Because all 60 addresses are collected, cleaned, and scored the same way, another researcher can start from this data and ask questions this exhibit did not: how the language of religion moves across the speeches, how second addresses differ from first ones, or how often a president speaks to other nations instead of to his own citizens. This exhibit is one reading of the data. The data is built to support many more.</p>
