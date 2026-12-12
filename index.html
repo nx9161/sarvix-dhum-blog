@@ -109,6 +109,10 @@
     article a { color: var(--lime); }
     .post-label { display: inline-flex; width: fit-content; color: var(--coral); font: 800 .76rem/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; padding: 8px 10px; border: 1px solid rgba(255,113,91,.28); border-radius: 999px; background: rgba(255,113,91,.07); }
     .sidebar { position: sticky; top: 112px; }
+    /* Reflection posts: the article scrolls inside its section while the sidebar stays fixed beside it */
+    section:not(#final-project) .article-layout > article { max-height: calc(100vh - 175px); overflow-y: auto; overscroll-behavior: contain; padding-right: 16px; scrollbar-width: thin; scrollbar-color: rgba(141,215,232,.35) transparent; }
+    section:not(#final-project) .article-layout > article::-webkit-scrollbar { width: 6px; }
+    section:not(#final-project) .article-layout > article::-webkit-scrollbar-thumb { background: rgba(141,215,232,.35); border-radius: 3px; }
     .sidebox { padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: rgba(17,29,48,.72); margin-bottom: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.12); }
     .sidebox h3 { font-size: 1rem; }
     .sidebox p, .sidebox li { color: var(--muted); font-size: .88rem; }
