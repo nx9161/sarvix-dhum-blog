@@ -44,7 +44,7 @@
     .nav-dropdown summary::-webkit-details-marker { display: none; }
     .nav-dropdown summary::after { content: "⌄"; color: var(--coral); }
     .nav-dropdown summary:hover, .nav-dropdown summary:focus-visible { background: rgba(200,241,105,.1); color: var(--lime); }
-    .nav-menu { position: fixed; right: max(20px, calc((100vw - var(--max)) / 2 + 20px)); top: 88px; z-index: 60; display: grid; min-width: 230px; max-height: calc(100vh - 116px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(200,241,105,.4) transparent; gap: 4px; padding: 8px; border: 1px solid rgba(200,241,105,.24); border-radius: 14px; background: rgba(17,29,48,.95); backdrop-filter: blur(18px); box-shadow: 0 18px 42px rgba(0,0,0,.32), 0 0 0 1px rgba(141,215,232,.06); }
+    .nav-menu { position: fixed; right: max(20px, calc((100vw - var(--max)) / 2 + 20px)); top: 88px; z-index: 60; display: grid; min-width: 230px; max-height: min(46vh, 340px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(200,241,105,.4) transparent; gap: 4px; padding: 8px; border: 1px solid rgba(200,241,105,.24); border-radius: 14px; background: rgba(17,29,48,.95); backdrop-filter: blur(18px); box-shadow: 0 18px 42px rgba(0,0,0,.32), 0 0 0 1px rgba(141,215,232,.06); }
     .nav-menu::-webkit-scrollbar { width: 6px; }
     .nav-menu::-webkit-scrollbar-thumb { background: rgba(200,241,105,.4); border-radius: 3px; }
     .nav-menu a { display: block; padding: 10px 12px; border-radius: 9px; color: var(--soft); white-space: nowrap; }
@@ -143,7 +143,7 @@
       .about-profile-mark { width: 132px; height: 132px; }
       .about-cards { grid-template-columns: 1fr; }
       nav { position: relative; width: 100%; gap: 11px; font-size: .8rem; }
-      .nav-menu { left: 14px; right: auto; top: 150px; min-width: min(250px, calc(100vw - 28px)); max-height: calc(100vh - 178px); z-index: 100; }
+      .nav-menu { left: 14px; right: auto; top: 150px; min-width: min(250px, calc(100vw - 28px)); z-index: 100; }
     }
     @media (max-width: 520px) {
       .shell { width: min(calc(100% - 28px), var(--max)); }
